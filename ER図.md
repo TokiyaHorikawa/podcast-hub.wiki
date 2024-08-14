@@ -23,12 +23,19 @@ erDiagram
         int podcast_channel_id FK
     }
 
+    CONTENT_TYPE {
+        int id PK
+        string name
+        string description
+    }
+
     CONTENT {
         int id PK
-        string type
-        string url
-        string description
+        string title
+        int type_id FK
+        string body
         int podcast_episode_id FK
+        datetime created_at
     }
 
     ISSUE {
@@ -55,6 +62,7 @@ erDiagram
     PODCAST_CHANNEL ||--o{ PODCAST_EPISODE : hosts
     PODCAST_EPISODE ||--o{ ISSUE : contains
     PODCAST_EPISODE ||--o{ CONTENT : has
+    CONTENT ||--|| CONTENT_TYPE : "is a"
     ISSUE ||--o{ PULL_REQUEST : has
     USER ||--o{ PULL_REQUEST : submits
 
