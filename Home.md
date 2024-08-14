@@ -19,4 +19,4 @@ Podcastファンの「貢献したい」気持ちを使って、自分が一番�
 ## プロダクトについて
 
 - [プロダクト構想](プロダクト構想)
-- [コテンラジオ wikiのデモ](https://github.com/TokiyaHorikawa/coten-radio-wiki-demo)
+- [コテンラジオwiki demo GitHub Repository](https://github.com/TokiyaHorikawa/coten-radio-wiki-demo/issues?q=is:issue)
