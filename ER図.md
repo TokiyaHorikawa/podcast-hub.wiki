@@ -8,11 +8,27 @@ erDiagram
         datetime created_at
     }
     
+    PODCAST_CHANNEL {
+        int id PK
+        string name
+        string description
+        datetime created_at
+    }
+
     PODCAST_EPISODE {
         int id PK
         string title
         string description
         date release_date
+        int podcast_channel_id FK
+    }
+
+    CONTENT {
+        int id PK
+        string type
+        string url
+        string description
+        int podcast_episode_id FK
     }
 
     ISSUE {
@@ -36,7 +52,10 @@ erDiagram
     }
 
     USER ||--o{ ISSUE : creates
+    PODCAST_CHANNEL ||--o{ PODCAST_EPISODE : hosts
     PODCAST_EPISODE ||--o{ ISSUE : contains
+    PODCAST_EPISODE ||--o{ CONTENT : has
     ISSUE ||--o{ PULL_REQUEST : has
     USER ||--o{ PULL_REQUEST : submits
+
 ```
