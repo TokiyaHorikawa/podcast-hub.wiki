@@ -21,3 +21,4 @@ Podcastファンの「貢献したい」気持ちを使って、自分が一番�
 - [プロダクト構想](プロダクト構想)
 - [ER図](ER図)
 - [コテンラジオwiki demo GitHub Repository](https://github.com/TokiyaHorikawa/coten-radio-wiki-demo/issues?q=is:issue)
+- [最小構成の設計](https://github.com/TokiyaHorikawa/podcast-hub/issues/1)
